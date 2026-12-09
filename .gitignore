@@ -1,0 +1,14 @@
+# Không đưa video, giọng nói, dữ liệu cá nhân lên repo
+*.mp4
+*.mov
+*.m4a
+*.mp3
+*.wav
+*.srt
+*.aac
+spec.json
+mask.mp4
+output/
+__pycache__/
+*.pyc
+.env

@@ -1,0 +1,39 @@
+{
+ "canvas": {"w": 1080, "h": 1920, "fps": 30},
+ "aroll": "aroll.mp4",
+ "mask": "mask.mp4",
+ "audio": {"sfx": true},
+ "captions": [
+  {"start": 0.3, "end": 1.8, "small": "Nhân viên part-time", "big": "Đừng bỏ qua", "style": "redbox"},
+  {"start": 1.8, "end": 3.6, "small": "Chúng ta không muốn", "big": "mất quyền lợi", "style": "reditalic"},
+  {"start": 3.6, "end": 5.6, "small": "Luật mới quy định", "big": "rõ ràng"},
+  {"start": 5.6, "end": 7.8, "small": "Tiền lương trong tháng", "big": "từ mức tối thiểu", "y": 0.155},
+  {"start": 7.8, "end": 10.0, "small": "Điều kiện là", "big": "tiền lương", "style": "redbox"},
+  {"start": 10.0, "end": 12.3, "small": "Chứ không phải", "big": "số ngày làm"},
+  {"start": 12.3, "end": 14.5, "small": "Doanh nghiệp cần", "big": "rà soát ngay"},
+  {"start": 14.5, "end": 17.0, "small": "Quy trình", "big": "4 bước"},
+  {"start": 17.0, "end": 20.0, "small": "Tóm lại", "big": "3 việc cần làm"},
+  {"start": 20.0, "end": 23.5, "small": "Bình luận", "big": "PART-TIME", "style": "redbox"}
+ ],
+ "cards": [
+  {"start": 5.6, "end": 9.8, "elements": [
+    {"kind": "stat", "label": "Đối tượng mới từ 01/7/2025", "value": "Part", "unit": "-time", "at": 6.0}
+  ]},
+  {"start": 14.5, "end": 17.0, "elements": [
+    {"kind": "flow", "items": [
+      {"icon": "doc", "label": "Lập danh sách", "at": 14.7},
+      {"icon": "money", "label": "So lương", "at": 15.2},
+      {"icon": "warning", "label": "Đánh dấu", "at": 15.7},
+      {"icon": "check", "label": "Đăng ký", "at": 16.2}
+    ]}
+  ]}
+ ],
+ "overlays": [
+  {"kind": "big_behind", "text": "BHXH", "start": 0.0, "end": 3.6, "size": 300, "y": 0.13},
+  {"kind": "lower_third", "name": "Nguyễn Văn A", "role": "HR · Tài chính · Vận hành", "start": 0.4, "end": 4.5},
+  {"kind": "doc_chip", "title": "Luật BHXH 41/2024/QH15", "sub": "Điểm l khoản 1 Điều 2 · hiệu lực 01/7/2025", "start": 3.6, "end": 5.6},
+  {"kind": "toggles", "start": 10.0, "end": 14.3, "items": [["Làm đủ ngày công", false, 10.2], ["Tiền lương ≥ mức tối thiểu", true, 11.0]]},
+  {"kind": "shout", "text": "Rà soát ngay", "start": 12.4, "end": 14.3, "size": 120},
+  {"kind": "checklist", "title": "Tóm lại", "start": 17.2, "end": 20.0, "items": [["Lập danh sách part-time", true, 17.4], ["So tiền lương với ngưỡng", true, 18.2], ["Đăng ký BHXH bắt buộc", true, 19.0]]}
+ ]
+}
