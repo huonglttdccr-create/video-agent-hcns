@@ -35,6 +35,8 @@ Agent (skill Claude) dựng video dọc 1080×1920 phong cách **Dark Motion** c
 | 5 | Dựng thử 15 giây | `python scripts/render.py spec.json -o preview.mp4 --preview 0-15` |
 | 6 | Dựng bản đầy đủ | `python scripts/render.py spec.json -o final.mp4` |
 
+Trang giới thiệu: https://video-agent-hcns.vercel.app
+
 Dùng với Claude: tải thư mục này lên dạng skill (Settings → Capabilities → Skills) hoặc đặt vào `~/.claude/skills/video-dark-motion-hr/` khi dùng Claude Code, rồi nói "dựng video dark motion".
 
 ## 4. Việc đang chờ cải tiến (chưa có trong bản 1.0)
